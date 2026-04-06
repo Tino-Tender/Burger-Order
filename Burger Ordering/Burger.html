@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MR Burger App</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<header>
+    <img src="Images/Icon.webp" alt="Burger" width="200" length="600"><h2>🍔 MR Burger</h2>
+</header>
+
+<div class="container">
+
+    <!-- Menu -->
+    <div class="menu">
+        <img src="Images/Menu.avif" alt="Burger" width="400">
+        <h3>Menu</h3>
+
+        <div class="item">
+            <h4>Classic Burger</h4>
+            <img src="Images/Classic.jpg" alt="Burger" width="400">
+            <p>$5</p>
+            <button onclick="addToCart('Classic Burger', 5)">Add</button>
+        </div>
+
+        <div class="item">
+            <h4>Cheese Burger</h4>
+            <img src="Images/Double Cheese.jpg" alt="Burger" width="400">
+            <p>$6</p>
+            <button onclick="addToCart('Cheese Burger', 6)">Add</button>
+        </div>
+
+        <div class="item">
+            <h4>Double Burger</h4>
+            <img src="Images/Double Burger.jpg" alt="Burger" width="400">
+            <p>$8</p>
+            <button onclick="addToCart('Double Burger', 8)">Add</button>
+        </div>
+
+    </div>
+
+    <!-- Cart -->
+    <div class="cart">
+        <h3>Cart</h3>
+        <ul id="cart"></ul>
+        <h4>Total: $<span id="total">0</span></h4>
+        <button onclick="clearCart()">Check out</button>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

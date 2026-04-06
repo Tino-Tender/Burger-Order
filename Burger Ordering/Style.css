@@ -1,0 +1,110 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f6f9;
+}
+
+header {
+    background: #e67e22;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.menu, .cart {
+    flex: 1;
+    background: rgb(212, 185, 63);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.item {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+/* Hover effect */
+button {
+    padding: 8px 12px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+/* Hover effect */
+button:hover {
+    background: #219150;
+}
+
+.cart ul {
+    list-style: none;
+    padding: 0;
+}
+.container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
+.item {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+
+/* Make items look like cards on mobile */
+@media (max-width: 768px) {
+    .item {
+        background: #fff;
+        padding: 15px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+}
+.item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+.cart ul li {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+@media (max-width: 768px) {
+    .cart {
+        position: sticky;
+        bottom: 0;
+        background: white;
+        padding: 15px;
+        box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+    }
+}
+header {
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    header {
+        font-size: 16px;
+        padding: 10px;
+    }
+}
